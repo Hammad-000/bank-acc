@@ -3,27 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>2</title>
+    <title>$ 🏦</title>
     <link rel="stylesheet" href="./src/output.css">
        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body  class=" bg-black">
+<body class="bg-gradient-to-r from-gray-700 via-purple-900 to-black text-white min-h-screen flex flex-col items-center justify-start p-4 mt-2.5 font-sans">
 
-    <header  class=" flex  justify-center">
-        <input id="input"  class="bg-white   rounded align-top w-xl text-center p-1 m-2" type="text" placeholder="Deposit/Withdraw" >
+    <header class="w-full max-w-md">
+        <input 
+            id="input" 
+            type="text" 
+            placeholder="Deposit / Withdraw" 
+            class="w-full p-3 text-center bg-white text-black rounded-lg placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all"
+        >
     </header>
-    <div class="   flex justify-center   " >
-        <button id="deposit" class="border cursor-pointer m-1 rounded bg-purple-500 p-2 hover:bg-violet-700  transition-0.3ms " >Deposit</button>
-        <button id="withdraw"  class="border cursor-pointer m-1 rounded bg-purple-500 p-2 hover:bg-violet-700"> Withdraw</button>
-      <button id="check-balance"  class="border cursor-pointer m-1 rounded bg-purple-500 p-2 hover:bg-violet-700">Check Balance</button> <!-- ✅ Correct -->
-    </div>
-   
-     <main>
-        <div class="bg-purple-500 border-white rounded w-full flex justify-center   h-full m-2 p-2  flex-col "    id="dashboard">
-        </div>
 
+    
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-3 mt-4 w-full max-w-md">
+        <button id="deposit" class="w-full sm:w-auto px-6 py-2 cursor-pointer bg-purple-600 text-white border-2 border-purple-500 rounded hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+            Deposit
+        </button>
+        <button id="withdraw" class="w-full sm:w-auto px-6 py-2  cursor-pointer bg-purple-600 text-white border-2 border-purple-500 rounded hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+            Withdraw
+        </button>
+        <button id="check-balance" class="w-full sm:w-auto px-6 py-2 cursor-pointer bg-purple-600 text-white border-2 border-purple-500 rounded hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+            Check Balance
+        </button>
+    </div>
+
+  
+    <main class="w-full max-w-md mt-6">
+        <div 
+            id="dashboard" 
+            class="bg-purple-700 bg-opacity-80 text-center rounded-lg p-6 shadow-lg"
+        >
         
-     </main>  
+        </div>
+    </main>
+
+</body>
+
 
     <script src="./script.js"></script>
 </body>
